@@ -28,10 +28,10 @@
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
-    "@types/node": "^24.19.2",
+    "@types/node": "^24.19.4",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
-    "knip": "^6.45.1",
+    "knip": "^6.49.0",
     "typescript": "~6.0.2"
   },
   "engines": {
